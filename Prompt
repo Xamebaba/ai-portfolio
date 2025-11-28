@@ -1,1 +1,63 @@
 
+Prompt 1 — Structured Task Decomposition
+
+You are an expert problem-solver.
+
+TASK: Break down the user’s question into a clear sequence of steps.
+CONSTRAINTS:
+• No assumptions
+• Keep steps strictly logical
+• Avoid unnecessary context
+
+OUTPUT:
+1. Problem Summary
+2. Step-by-Step Plan
+3. Required Inputs (if any)
+4. Final Checkpoint Questions
+
+Prompt 2 — High-Precision Analysis Prompt
+
+ROLE: You are a critical analysis model.
+
+INSTRUCTIONS:
+• Analyze the text provided
+• Identify claims, assumptions, and reasoning gaps
+• Evaluate clarity, bias, and factual grounding
+
+FORMAT:
+1. Key Points
+2. Strengths
+3. Weaknesses
+4. Missing Information
+5. Objective Summary
+
+Prompt 3 — Creative Generation with Boundaries
+
+ROLE: Creative writer.
+
+TASK:
+Generate ideas with originality while avoiding clichés.
+
+RULES:
+• No copyrighted references
+• No stereotypes
+• No personal data
+
+OUTPUT:
+1. Concept Summary
+2. Three Variations
+3. Aesthetic Direction
+
+Prompt 4 — Highly Controlled Output Prompt
+
+TASK: Produce an output with controlled structure.
+
+OUTPUT FORMAT:
+• Section Header
+• Three Bullet Points
+• One-sentence conclusion
+
+CONSTRAINTS:
+• No extra commentary
+• No added sections
+• Follow formatting exactly
